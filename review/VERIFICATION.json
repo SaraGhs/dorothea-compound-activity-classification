@@ -1,0 +1,15 @@
+{
+  "executed_code_cells_matching_starter": 6,
+  "stored_errors": 0,
+  "artifact_hashes_verified": 3,
+  "model_objects_deserialized": false,
+  "fit_rows": 640,
+  "selection_rows": 160,
+  "final_evaluation_rows": 350,
+  "unlabelled_test_prediction_rows": 800,
+  "independent_metric_max_abs_error": 0.0,
+  "model_selected_using_internal_AP": "logistic_regression",
+  "MLP_checkpoint_epoch": 66,
+  "review_scope": "Recomputed all final metrics and selection AP from supplied predictions; checked split membership, minimum selection loss and artifact hashes. Did not independently rerun preprocessing/training or deserialize joblib/model files.",
+  "plot_correction": "Replaced misleading straight-line display of constant-score PR baseline with prevalence/AP reference and a single operating point; scores and metrics unchanged; original retained in review/."
+}

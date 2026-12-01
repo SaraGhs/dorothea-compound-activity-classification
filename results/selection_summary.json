@@ -1,0 +1,14 @@
+{
+  "selected_model": "logistic_regression",
+  "internal_AP": {
+    "prior_baseline": 0.1,
+    "logistic_regression": 0.8007906452021155,
+    "MLP": 0.7251676570791274
+  },
+  "best_MLP_epoch": 66,
+  "best_MLP_selection_BCE": 0.1414841264486313,
+  "positive_class_weight": 9.32258064516129,
+  "seconds": 4.6884167194366455,
+  "checkpoint_reload_logits_match": true,
+  "final_evaluation_used_for_selection": false
+}

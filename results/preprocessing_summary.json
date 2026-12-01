@@ -1,0 +1,16 @@
+{
+  "original_features": 100000,
+  "nonconstant_fit_features": 85585,
+  "components": 50,
+  "svd_explained_variance_ratio_sum": 0.18008828163146973,
+  "fit_class_counts": {
+    "0": 578,
+    "1": 62
+  },
+  "selection_class_counts": {
+    "0": 144,
+    "1": 16
+  },
+  "device": "cpu",
+  "final_evaluation_not_used_for_fitting": true
+}

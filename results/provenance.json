@@ -1,0 +1,17 @@
+{
+  "source_page": "https://archive.ics.uci.edu/dataset/169/dorothea",
+  "download_url": "https://archive.ics.uci.edu/static/public/169/dorothea.zip",
+  "sha256": "e12e0401e0cf9a5eb7f5a43cf1a0b261be6663db6b441080e1cdd8368753732e",
+  "bytes": 5055101,
+  "archive_members": [
+    "DOROTHEA/",
+    "DOROTHEA/dorothea.param",
+    "DOROTHEA/dorothea_test.data",
+    "DOROTHEA/dorothea_train.data",
+    "DOROTHEA/dorothea_train.labels",
+    "DOROTHEA/dorothea_valid.data",
+    "Dataset.pdf",
+    "dorothea_valid.labels"
+  ],
+  "status": "Input audit only; no classifier trained"
+}

@@ -1,0 +1,16 @@
+{
+  "archive_hash_verified": true,
+  "official_partitions_preserved": true,
+  "fit_rows": 640,
+  "internal_selection_rows": 160,
+  "final_evaluation_rows": 350,
+  "unlabelled_official_test_rows": 800,
+  "preprocessing_fit_only": true,
+  "MLP_batch_shapes_checked": true,
+  "MLP_reload_logits_match": true,
+  "selected_model": "logistic_regression",
+  "threshold": 0.5,
+  "final_evaluation_used_for_selection": false,
+  "scaffold_independent_split": false,
+  "clinical_validation": false
+}

@@ -1,0 +1,14 @@
+{
+  "preprocessing.joblib": {
+    "bytes": 17920177,
+    "sha256": "bea1d67071abc9e6cda6cc6cc63fe6ed3bc8d1a48759df6ef2c0eae99d696686"
+  },
+  "baseline_models.joblib": {
+    "bytes": 1625,
+    "sha256": "6d23f80b200b56f24e2c282226e7792601d466862c681c0275ac61257b07d926"
+  },
+  "mlp_best.pt": {
+    "bytes": 9313,
+    "sha256": "51fd641aba52d3b1c1326ba064882cd8f522885790eb632c0dcc0cfdc960c0bb"
+  }
+}
